@@ -14,7 +14,7 @@ export default defineConfig(({ mode }) => {
         }
       : {}),
     plugins: [react()],
-    base: mode === 'production' ? '/qa-portafolio/' : '/',
+    base: mode === 'production' ? '/portafolio-qa/' : '/',
     test: {
       globals: true,
       environment: 'jsdom',
